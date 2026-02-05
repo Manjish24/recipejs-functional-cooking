@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>RecipeJS - Your Functional Cooking Companion</title>
+	<link rel="stylesheet" href="Style.css">
+</head>
+<body>
+	<header>
+		<h1>🍳 RecipeJS</h1>
+		<p>Your Functional Cooking Companion</p>
+		<div class="search">
+			<input id="search-input" type="search" placeholder="Search recipes or ingredients..." />
+			<button id="clear-search" hidden>Clear</button>
+		</div>
+	</header>
+
+	<main>
+		<div class="controls">
+			<div class="filters">
+				<button class="control-btn" data-filter="favorites">Favorites Only</button>
+				<button class="control-btn active" data-filter="all">Show All</button>
+				<button class="control-btn" data-filter="easy">Easy</button>
+				<button class="control-btn" data-filter="medium">Medium</button>
+				<button class="control-btn" data-filter="hard">Hard</button>
+				<button class="control-btn" data-filter="quick">Quick Recipes (&lt; 30min)</button>
+			</div>
+			<div class="sorts">
+				<button class="control-btn active" data-sort="none">Default Order</button>
+				<button class="control-btn" data-sort="name">Name (A-Z)</button>
+				<button class="control-btn" data-sort="time">Time (Fastest First)</button>
+			</div>
+		</div>
+
+		<div id="recipe-counter">Showing 8 of 8</div>
+		<div id="recipe-container">
+			<!-- Recipe cards will be rendered here by JavaScript -->
+		</div>
+	</main>
+
+	<script src="app.js"></script>
+</body>
+</html>
+
